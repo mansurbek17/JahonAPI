@@ -4,3 +4,6 @@ from django.apps import AppConfig
 class UniversitetConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
     name = 'universitet'
+
+def ready(self):
+    import universitet.signals 
